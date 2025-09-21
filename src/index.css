@@ -1,0 +1,152 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f3f4f6;
+  line-height: 1.5;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f9fafb;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d1d5db;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #9ca3af;
+}
+
+/* ReactFlow custom styles with light indigo theme */
+.react-flow__handle {
+  width: 16px !important;
+  height: 16px !important;
+  border: 2px solid #a5b4fc !important;
+  background: #ffffff !important;
+  border-radius: 50% !important;
+  transition: all 0.2s ease-in-out !important;
+  z-index: 1000 !important;
+  transform: translateY(-50%) !important; /* Center vertically */
+  position: absolute !important;
+}
+
+.react-flow__handle.react-flow__handle-left {
+  left: -8px !important;
+}
+
+.react-flow__handle.react-flow__handle-right {
+  right: -8px !important;
+}
+
+.react-flow__handle:hover {
+  background: #ffffff !important;
+  border-color: #818cf8 !important;
+  transform: translateY(-50%) !important; /* Maintain position on hover */
+  box-shadow: 0 0 8px rgba(165, 180, 252, 0.5) !important;
+}
+
+.react-flow__edge-path {
+  stroke: #a5b4fc !important;
+  stroke-width: 2px !important;
+}
+
+.react-flow__edge.selected .react-flow__edge-path {
+  stroke: #818cf8 !important;
+  stroke-width: 3px !important;
+}
+
+/* Remove ReactFlow's default selection styling completely */
+.react-flow__node.selected {
+  box-shadow: none !important;
+}
+
+.react-flow__node.selected > div {
+  border-color: #6366f1 !important;
+  border-width: 3px !important;
+}
+
+/* Remove any square selection outlines */
+.react-flow__nodesselection-rect {
+  display: none !important;
+}
+
+.react-flow__controls {
+  background: #ffffff !important;
+  border: 1px solid #e5e7eb !important;
+  border-radius: 8px !important;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1) !important;
+  display: flex !important;
+  flex-direction: row !important;
+  padding: 4px !important;
+  gap: 2px !important;
+}
+
+.react-flow__controls button {
+  background: #ffffff !important;
+  border: none !important;
+  color: #374151 !important;
+  border-radius: 4px !important;
+  margin: 0 !important;
+  transition: all 0.2s ease-in-out !important;
+  width: 32px !important;
+  height: 32px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+.react-flow__controls button:hover {
+  background: #f9fafb !important;
+  color: #a5b4fc !important;
+}
+
+.react-flow__minimap {
+  background: #ffffff !important;
+  border: 1px solid #e5e7eb !important;
+  border-radius: 8px !important;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Smooth animations */
+.react-flow__node {
+  transition: all 0.2s ease-in-out !important;
+}
+
+.react-flow__edge {
+  transition: all 0.2s ease-in-out !important;
+}
+
+/* Remove focus outline for better UX */
+button:focus,
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none !important;
+}
+
+/* Fix for dropdown arrows */
+select {
+  -webkit-appearance: none !important;
+    -moz-appearance: none !important;
+  appearance: none !important;
+}
+
+/* Remove text shadows from buttons */
+button, button * {
+  text-shadow: none !important;
+}
